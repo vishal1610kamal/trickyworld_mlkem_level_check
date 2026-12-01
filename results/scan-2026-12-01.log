@@ -1,0 +1,1551 @@
+2026-12-01T06:07:15Z
+# pqlevel 1.0.0 scan started 2026-12-01T06:07:15Z, 89 host(s)
+www.onlinesbi.sbi:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+sbi.co.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.hdfcbank.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+netbanking.hdfcbank.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.icicibank.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+infinity.icicibank.com:443
+  TLS 1.3 check: ServerHello, TLS version 0x0303
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, MLKEM512             no      (alert handshake_failure)
+  real key share, MLKEM768             no      (alert handshake_failure)
+  real key share, MLKEM1024            no      (alert handshake_failure)
+  real key share, SecP256r1MLKEM768    no      (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets ServerHello, TLS version 0x0303
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets ServerHello, TLS version 0x0303
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets ServerHello, TLS version 0x0303
+  Go 1.26-1.27 crypto/tls client (default)                   gets ServerHello, TLS version 0x0303
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets ServerHello, TLS version 0x0303
+  strongest level on offer: no TLS 1.3
+www.axisbank.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+omni.axisbank.co.in:443
+  TLS 1.3 check: [Errno -2] Name or service not known
+  strongest level on offer: no answer
+  error: baseline: [Errno -2] Name or service not known
+www.kotak.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+netbanking.kotak.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.pnbindia.in:443
+  TLS 1.3 check: timed out
+  strongest level on offer: no answer
+  error: baseline: timed out
+www.netpnb.com:443
+  TLS 1.3 check: [Errno -2] Name or service not known
+  strongest level on offer: no answer
+  error: baseline: [Errno -2] Name or service not known
+www.bankofbaroda.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      unclear  (timed out; then picked secp384r1 over it; the server may just prefer secp384r1)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets timed out
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets timed out
+  strongest level on offer: classical only
+www.canarabank.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     accepts  (HelloRetryRequest for SecP384r1MLKEM1024)
+  MLKEM1024              refuses  (alert close_notify)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (alert close_notify)
+  MLKEM512               refuses  (alert close_notify)
+  X25519Kyber768Draft00  refuses  (alert close_notify)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   yes     (ServerHello with SecP384r1MLKEM1024 (1665-byte share))
+  offered both ML-KEM-1024 and -768 hybrids without shares: prefers X25519MLKEM768 whatever the client's order
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-1024 hybrid
+www.unionbankofindia.co.in:443
+  TLS 1.3 check: timed out
+  strongest level on offer: no answer
+  error: baseline: timed out
+www.bankofindia.co.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.indianbank.in:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets secp256r1
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets secp256r1 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.centralbankofindia.co.in:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets secp256r1 after a HelloRetryRequest
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets secp256r1 after a HelloRetryRequest
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets secp256r1
+  Go 1.26-1.27 crypto/tls client (default)                   gets secp256r1 after a HelloRetryRequest
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets secp256r1 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.iob.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     accepts  (HelloRetryRequest for SecP384r1MLKEM1024)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   yes     (ServerHello with SecP384r1MLKEM1024 (1665-byte share))
+  offered both ML-KEM-1024 and -768 hybrids without shares: prefers X25519MLKEM768 whatever the client's order
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-1024 hybrid
+www.ucobank.com:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets secp256r1 after a HelloRetryRequest
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets secp256r1 after a HelloRetryRequest
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets secp256r1
+  Go 1.26-1.27 crypto/tls client (default)                   gets secp256r1 after a HelloRetryRequest
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets secp256r1 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.idbibank.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     unclear  ([Errno 104] Connection reset by peer; then picked secp384r1 over it; the server may just prefer secp384r1)
+  MLKEM1024              unclear  ([Errno 104] Connection reset by peer; then picked secp384r1 over it; the server may just prefer secp384r1)
+  X25519MLKEM768         unclear  ([Errno 104] Connection reset by peer; then picked secp384r1 over it; the server may just prefer secp384r1)
+  SecP256r1MLKEM768      unclear  ([Errno 104] Connection reset by peer; then picked secp384r1 over it; the server may just prefer secp384r1)
+  MLKEM768               unclear  ([Errno 104] Connection reset by peer; then picked secp384r1 over it; the server may just prefer secp384r1)
+  MLKEM512               unclear  ([Errno 104] Connection reset by peer; then picked secp384r1 over it; the server may just prefer secp384r1)
+  X25519Kyber768Draft00  unclear  ([Errno 104] Connection reset by peer; then picked secp384r1 over it; the server may just prefer secp384r1)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.idfcfirstbank.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.indusind.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.yesbank.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.federalbank.co.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.rblbank.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.aubank.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.incometax.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+eportal.incometax.gov.in:443
+  TLS 1.3 check: ServerHello, TLS version 0x0303
+  SecP384r1MLKEM1024     unclear  ([Errno 104] Connection reset by peer; then ServerHello, TLS version 0x0303)
+  MLKEM1024              unclear  ([Errno 104] Connection reset by peer; then ServerHello, TLS version 0x0303)
+  X25519MLKEM768         unclear  ([Errno 104] Connection reset by peer; then ServerHello, TLS version 0x0303)
+  SecP256r1MLKEM768      unclear  ([Errno 104] Connection reset by peer; then ServerHello, TLS version 0x0303)
+  MLKEM768               unclear  ([Errno 104] Connection reset by peer; then ServerHello, TLS version 0x0303)
+  MLKEM512               unclear  ([Errno 104] Connection reset by peer; then ServerHello, TLS version 0x0303)
+  X25519Kyber768Draft00  unclear  ([Errno 104] Connection reset by peer; then ServerHello, TLS version 0x0303)
+  real key share, MLKEM512             unknown ([Errno 104] Connection reset by peer)
+  real key share, MLKEM768             unknown ([Errno 104] Connection reset by peer)
+  real key share, MLKEM1024            unknown ([Errno 104] Connection reset by peer)
+  real key share, SecP256r1MLKEM768    unknown ([Errno 104] Connection reset by peer)
+  real key share, X25519MLKEM768       unknown ([Errno 104] Connection reset by peer)
+  real key share, SecP384r1MLKEM1024   unknown ([Errno 104] Connection reset by peer)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets ServerHello, TLS version 0x0303
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets ServerHello, TLS version 0x0303
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets ServerHello, TLS version 0x0303
+  Go 1.26-1.27 crypto/tls client (default)                   gets ServerHello, TLS version 0x0303
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets ServerHello, TLS version 0x0303
+  strongest level on offer: no TLS 1.3
+uidai.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+myaadhaar.uidai.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets secp256r1 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.digilocker.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.india.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.irctc.co.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.gst.gov.in:443
+  TLS 1.3 check: ServerHello, TLS version 0x0303
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, MLKEM512             no      (alert handshake_failure)
+  real key share, MLKEM768             no      (alert handshake_failure)
+  real key share, MLKEM1024            no      (alert handshake_failure)
+  real key share, SecP256r1MLKEM768    no      (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets ServerHello, TLS version 0x0303
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets ServerHello, TLS version 0x0303
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets ServerHello, TLS version 0x0303
+  Go 1.26-1.27 crypto/tls client (default)                   gets ServerHello, TLS version 0x0303
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets ServerHello, TLS version 0x0303
+  strongest level on offer: no TLS 1.3
+www.epfindia.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert close_notify)
+  MLKEM1024              refuses  (alert close_notify)
+  X25519MLKEM768         refuses  (alert close_notify)
+  SecP256r1MLKEM768      refuses  (alert close_notify)
+  MLKEM768               refuses  (alert close_notify)
+  MLKEM512               refuses  (alert close_notify)
+  X25519Kyber768Draft00  refuses  (alert close_notify)
+  real key share, X25519MLKEM768       no      (alert close_notify)
+  real key share, SecP384r1MLKEM1024   no      (alert close_notify)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+unifiedportal-mem.epfindia.gov.in:443
+  TLS 1.3 check: timed out
+  strongest level on offer: no answer
+  error: baseline: timed out
+www.rbi.org.in:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.cert-in.org.in:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets secp256r1 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.passportindia.gov.in:443
+  TLS 1.3 check: ServerHello, TLS version 0x0303
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, MLKEM512             no      (alert handshake_failure)
+  real key share, MLKEM768             no      (alert handshake_failure)
+  real key share, MLKEM1024            no      (alert handshake_failure)
+  real key share, SecP256r1MLKEM768    no      (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets ServerHello, TLS version 0x0303
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets ServerHello, TLS version 0x0303
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets ServerHello, TLS version 0x0303
+  Go 1.26-1.27 crypto/tls client (default)                   gets ServerHello, TLS version 0x0303
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets ServerHello, TLS version 0x0303
+  strongest level on offer: no TLS 1.3
+www.mygov.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+web.umang.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+parivahan.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets secp256r1
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets secp256r1 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.meity.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.sebi.gov.in:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets secp256r1
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets secp256r1 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.nseindia.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.bseindia.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+licindia.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.npci.org.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.bhimupi.org.in:443
+  TLS 1.3 check: ServerHello, TLS version 0x0303
+  SecP384r1MLKEM1024     refuses  (alert close_notify)
+  MLKEM1024              refuses  (alert close_notify)
+  X25519MLKEM768         refuses  (alert close_notify)
+  SecP256r1MLKEM768      refuses  (alert close_notify)
+  MLKEM768               refuses  (alert close_notify)
+  MLKEM512               refuses  (alert close_notify)
+  X25519Kyber768Draft00  refuses  (alert close_notify)
+  real key share, MLKEM512             no      (alert close_notify)
+  real key share, MLKEM768             no      (alert close_notify)
+  real key share, MLKEM1024            no      (alert close_notify)
+  real key share, SecP256r1MLKEM768    no      (alert close_notify)
+  real key share, X25519MLKEM768       no      (alert close_notify)
+  real key share, SecP384r1MLKEM1024   no      (alert close_notify)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets ServerHello, TLS version 0x0303
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets ServerHello, TLS version 0x0303
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets ServerHello, TLS version 0x0303
+  Go 1.26-1.27 crypto/tls client (default)                   gets ServerHello, TLS version 0x0303
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets ServerHello, TLS version 0x0303
+  strongest level on offer: no TLS 1.3
+paytm.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.phonepe.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.razorpay.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+api.razorpay.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert close_notify)
+  MLKEM1024              refuses  (alert close_notify)
+  X25519MLKEM768         refuses  (alert close_notify)
+  SecP256r1MLKEM768      refuses  (alert close_notify)
+  MLKEM768               refuses  (alert close_notify)
+  MLKEM512               refuses  (alert close_notify)
+  X25519Kyber768Draft00  refuses  (alert close_notify)
+  real key share, X25519MLKEM768       no      (alert close_notify)
+  real key share, SecP384r1MLKEM1024   no      (alert close_notify)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.cashfree.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+api.cashfree.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.payu.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.billdesk.com:443
+  TLS 1.3 check: ServerHello, TLS version 0x0303
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (ServerHello, TLS version 0x0303 (no TLS 1.3 with this group))
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (ServerHello, TLS version 0x0303 (no TLS 1.3 with this group))
+  real key share, MLKEM512             no      (alert handshake_failure)
+  real key share, MLKEM768             no      (alert handshake_failure)
+  real key share, MLKEM1024            no      (alert handshake_failure)
+  real key share, SecP256r1MLKEM768    no      (alert handshake_failure)
+  real key share, X25519MLKEM768       unknown (ServerHello, TLS version 0x0303)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets ServerHello, TLS version 0x0303
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets ServerHello, TLS version 0x0303
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets ServerHello, TLS version 0x0303
+  Go 1.26-1.27 crypto/tls client (default)                   gets ServerHello, TLS version 0x0303
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets ServerHello, TLS version 0x0303
+  strongest level on offer: no TLS 1.3
+www.mobikwik.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.cred.club:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.bharatpe.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+api.juspay.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert close_notify)
+  MLKEM1024              refuses  (alert close_notify)
+  X25519MLKEM768         refuses  (alert close_notify)
+  SecP256r1MLKEM768      refuses  (alert close_notify)
+  MLKEM768               refuses  (alert close_notify)
+  MLKEM512               refuses  (alert close_notify)
+  X25519Kyber768Draft00  refuses  (alert close_notify)
+  real key share, X25519MLKEM768       no      (alert close_notify)
+  real key share, SecP384r1MLKEM1024   no      (alert close_notify)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+secure.ccavenue.com:443
+  TLS 1.3 check: ServerHello, TLS version 0x0303
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, MLKEM512             no      (alert handshake_failure)
+  real key share, MLKEM768             no      (alert handshake_failure)
+  real key share, MLKEM1024            no      (alert handshake_failure)
+  real key share, SecP256r1MLKEM768    no      (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets ServerHello, TLS version 0x0303
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets ServerHello, TLS version 0x0303
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets ServerHello, TLS version 0x0303
+  Go 1.26-1.27 crypto/tls client (default)                   gets ServerHello, TLS version 0x0303
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets ServerHello, TLS version 0x0303
+  strongest level on offer: no TLS 1.3
+www.google.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              accepts  (HelloRetryRequest for MLKEM1024)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets MLKEM1024 after a HelloRetryRequest
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-1024 alone
+pay.google.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              accepts  (HelloRetryRequest for MLKEM1024)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets MLKEM1024 after a HelloRetryRequest
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-1024 alone
+www.cloudflare.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.microsoft.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.apple.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+github.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.wikipedia.org:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.amazon.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.amazon.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+aws.amazon.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM1024              refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  MLKEM512               refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  X25519Kyber768Draft00  refuses  (timed out when offered alone; picked secp384r1 over it, though it picks X25519MLKEM768 over secp384r1)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   unknown (timed out)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+kms.ap-south-1.amazonaws.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert close_notify)
+  MLKEM1024              refuses  (alert close_notify)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (alert close_notify)
+  MLKEM512               refuses  (alert close_notify)
+  X25519Kyber768Draft00  refuses  (alert close_notify)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert close_notify)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+secretsmanager.ap-south-1.amazonaws.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert close_notify)
+  MLKEM1024              refuses  (alert close_notify)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      accepts  (HelloRetryRequest for SecP256r1MLKEM768)
+  MLKEM768               refuses  (alert close_notify)
+  MLKEM512               refuses  (alert close_notify)
+  X25519Kyber768Draft00  refuses  (alert close_notify)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert close_notify)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.facebook.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.whatsapp.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.netflix.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         refuses  (alert handshake_failure)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       no      (alert handshake_failure)
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets x25519
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets x25519
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets x25519
+  Go 1.26-1.27 crypto/tls client (default)                   gets x25519
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets x25519 after a HelloRetryRequest
+  strongest level on offer: classical only
+www.linkedin.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+x.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+openai.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+api.anthropic.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.akamai.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.fastly.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.nist.gov:443
+  TLS 1.3 check: HelloRetryRequest for secp256r1
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.gov.uk:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  refuses  (alert handshake_failure)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+signal.org:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.zoho.com:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+www.trickyworld.in:443
+  TLS 1.3 check: HelloRetryRequest for x25519
+  SecP384r1MLKEM1024     refuses  (alert handshake_failure)
+  MLKEM1024              refuses  (alert handshake_failure)
+  X25519MLKEM768         accepts  (HelloRetryRequest for X25519MLKEM768)
+  SecP256r1MLKEM768      refuses  (alert handshake_failure)
+  MLKEM768               refuses  (alert handshake_failure)
+  MLKEM512               refuses  (alert handshake_failure)
+  X25519Kyber768Draft00  accepts  (HelloRetryRequest for X25519Kyber768Draft00)
+  real key share, X25519MLKEM768       yes     (ServerHello with X25519MLKEM768 (1120-byte share))
+  real key share, SecP384r1MLKEM1024   no      (alert handshake_failure)
+  Chrome 131-159, Edge, Brave, Opera (default)               gets X25519MLKEM768
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2    gets X25519MLKEM768
+  Firefox 154+ with security.tls.enable_mlkem1024 = true     gets X25519MLKEM768
+  Go 1.26-1.27 crypto/tls client (default)                   gets X25519MLKEM768
+  A client you control, set to prefer ML-KEM-1024 hybrids    gets X25519MLKEM768
+  strongest level on offer: ML-KEM-768 hybrid
+
+84 host(s) answered (of 89); TLS 1.3 on 77
+  SecP384r1MLKEM1024       2 of 84
+  MLKEM1024                2 of 84
+  X25519MLKEM768          58 of 84
+  SecP256r1MLKEM768       16 of 84
+  MLKEM768                 0 of 84
+  MLKEM512                 0 of 84
+  X25519Kyber768Draft00   16 of 84
+  Chrome 131-159, Edge, Brave, Opera (default): ML-KEM-1024 from 0, ML-KEM-768 from 58, neither from 26
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2: ML-KEM-1024 from 2, ML-KEM-768 from 56, neither from 26
+  Firefox 154+ with security.tls.enable_mlkem1024 = true: ML-KEM-1024 from 0, ML-KEM-768 from 58, neither from 26
+  Go 1.26-1.27 crypto/tls client (default): ML-KEM-1024 from 0, ML-KEM-768 from 58, neither from 26
+  A client you control, set to prefer ML-KEM-1024 hybrids: ML-KEM-1024 from 0, ML-KEM-768 from 58, neither from 26
+
+Banks: 23 host(s) answered (of 27); TLS 1.3 on 22
+  SecP384r1MLKEM1024       2 of 23
+  MLKEM1024                0 of 23
+  X25519MLKEM768          14 of 23
+  SecP256r1MLKEM768        2 of 23
+  MLKEM768                 0 of 23
+  MLKEM512                 0 of 23
+  X25519Kyber768Draft00    6 of 23
+  Chrome 131-159, Edge, Brave, Opera (default): ML-KEM-1024 from 0, ML-KEM-768 from 14, neither from 9
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2: ML-KEM-1024 from 0, ML-KEM-768 from 14, neither from 9
+  Firefox 154+ with security.tls.enable_mlkem1024 = true: ML-KEM-1024 from 0, ML-KEM-768 from 14, neither from 9
+  Go 1.26-1.27 crypto/tls client (default): ML-KEM-1024 from 0, ML-KEM-768 from 14, neither from 9
+  A client you control, set to prefer ML-KEM-1024 hybrids: ML-KEM-1024 from 0, ML-KEM-768 from 14, neither from 9
+
+Government and regulators: 20 host(s) answered (of 21); TLS 1.3 on 17
+  SecP384r1MLKEM1024       0 of 20
+  MLKEM1024                0 of 20
+  X25519MLKEM768          11 of 20
+  SecP256r1MLKEM768        3 of 20
+  MLKEM768                 0 of 20
+  MLKEM512                 0 of 20
+  X25519Kyber768Draft00    0 of 20
+  Chrome 131-159, Edge, Brave, Opera (default): ML-KEM-1024 from 0, ML-KEM-768 from 11, neither from 9
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2: ML-KEM-1024 from 0, ML-KEM-768 from 11, neither from 9
+  Firefox 154+ with security.tls.enable_mlkem1024 = true: ML-KEM-1024 from 0, ML-KEM-768 from 11, neither from 9
+  Go 1.26-1.27 crypto/tls client (default): ML-KEM-1024 from 0, ML-KEM-768 from 11, neither from 9
+  A client you control, set to prefer ML-KEM-1024 hybrids: ML-KEM-1024 from 0, ML-KEM-768 from 11, neither from 9
+
+UPI and payments: 15 host(s) answered (of 15); TLS 1.3 on 12
+  SecP384r1MLKEM1024       0 of 15
+  MLKEM1024                0 of 15
+  X25519MLKEM768          10 of 15
+  SecP256r1MLKEM768        6 of 15
+  MLKEM768                 0 of 15
+  MLKEM512                 0 of 15
+  X25519Kyber768Draft00    3 of 15
+  Chrome 131-159, Edge, Brave, Opera (default): ML-KEM-1024 from 0, ML-KEM-768 from 10, neither from 5
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2: ML-KEM-1024 from 0, ML-KEM-768 from 10, neither from 5
+  Firefox 154+ with security.tls.enable_mlkem1024 = true: ML-KEM-1024 from 0, ML-KEM-768 from 10, neither from 5
+  Go 1.26-1.27 crypto/tls client (default): ML-KEM-1024 from 0, ML-KEM-768 from 10, neither from 5
+  A client you control, set to prefer ML-KEM-1024 hybrids: ML-KEM-1024 from 0, ML-KEM-768 from 10, neither from 5
+
+Global reference points: 26 host(s) answered (of 26); TLS 1.3 on 26
+  SecP384r1MLKEM1024       0 of 26
+  MLKEM1024                2 of 26
+  X25519MLKEM768          23 of 26
+  SecP256r1MLKEM768        5 of 26
+  MLKEM768                 0 of 26
+  MLKEM512                 0 of 26
+  X25519Kyber768Draft00    7 of 26
+  Chrome 131-159, Edge, Brave, Opera (default): ML-KEM-1024 from 0, ML-KEM-768 from 23, neither from 3
+  Chrome 146+ with policy PreferSlowKexAlgorithms = cnsa2: ML-KEM-1024 from 2, ML-KEM-768 from 21, neither from 3
+  Firefox 154+ with security.tls.enable_mlkem1024 = true: ML-KEM-1024 from 0, ML-KEM-768 from 23, neither from 3
+  Go 1.26-1.27 crypto/tls client (default): ML-KEM-1024 from 0, ML-KEM-768 from 23, neither from 3
+  A client you control, set to prefer ML-KEM-1024 hybrids: ML-KEM-1024 from 0, ML-KEM-768 from 23, neither from 3
+2026-12-01T06:10:26Z
