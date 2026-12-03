@@ -1,0 +1,18 @@
+# SSH endpoints developers push code to, checked on 3 December 2026: one connection each, closed after the
+# server's algorithm lists (no login, no key exchange).
+# == Code hosting
+github.com
+ssh.github.com:443
+gitlab.com
+altssh.gitlab.com:443
+bitbucket.org
+altssh.bitbucket.org:443
+ssh.dev.azure.com
+vs-ssh.visualstudio.com
+git-codecommit.ap-south-1.amazonaws.com
+hf.co
+codeberg.org
+gitea.com
+git.sr.ht
+git.launchpad.net
+aur.archlinux.org

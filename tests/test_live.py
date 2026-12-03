@@ -2,8 +2,10 @@
 import os
 import unittest
 
+from pqlevel import certs as C
 from pqlevel import groups as G
 from pqlevel import probe
+from pqlevel import ssh as S
 
 LIVE = os.environ.get("PQLEVEL_LIVE") == "1"
 
@@ -21,6 +23,17 @@ class Live(unittest.TestCase):
     def test_google_answers_the_empty_key_share(self):
         base = probe.baseline("www.google.com", 443, 15)
         self.assertEqual(base.kind, "hello_retry", base.describe())
+
+    def test_github_ssh_offers_ml_kem(self):
+        info = S.fetch("github.com", 22, timeout=15)
+        self.assertEqual(info.error, "")
+        self.assertIn("mlkem768x25519-sha256", info.pq_kex())
+        self.assertEqual(info.negotiate(S.CLIENTS["openssh-10"])[0], "mlkem768x25519-sha256")
+
+    def test_google_certificate_is_read(self):
+        rep = C.fetch("www.google.com", 443, timeout=15)
+        self.assertEqual(rep.error, "")
+        self.assertTrue(rep.leaf.key.label)
 
 
 if __name__ == "__main__":

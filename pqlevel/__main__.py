@@ -1,4 +1,4 @@
-"""python3 -m pqlevel {scan,clients,config,cost,profiles} ..."""
+"""python3 -m pqlevel {scan,clients,config,cost,profiles,ssh,certs,local} ..."""
 from __future__ import annotations
 
 import argparse
@@ -9,6 +9,9 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 
 from . import __version__, config, cost, probe
+from . import certs as C
+from . import local as L
+from . import ssh as SSH
 from . import groups as G
 from .profiles import BROWSERS, PROFILES
 
@@ -154,6 +157,109 @@ def cmd_cost(a: argparse.Namespace) -> int:
     return 0
 
 
+def _host_list(a: argparse.Namespace, default_port: int) -> tuple[list[tuple[str, int]], dict[str, str]]:
+    out, sections = [], {}
+    names = list(a.hosts)
+    current = ""
+    if getattr(a, "file", None):
+        with open(a.file, encoding="utf-8") as fh:
+            for ln in fh:
+                if ln.startswith("# =="):
+                    current = ln[4:].strip()
+                    continue
+                name = ln.split("#")[0].strip()
+                if name:
+                    names.append(name)
+                    if current:
+                        sections[name] = current
+    for n in names:
+        h = n.removeprefix("https://").split("/")[0]
+        host, sep, port = h.rpartition(":")
+        hp = (host, int(port)) if sep and port.isdigit() and h.count(":") == 1 else (h, default_port)
+        out.append(hp)
+        if n in sections:
+            sections[f"{hp[0]}:{hp[1]}"] = sections.pop(n)
+    return out, sections
+
+
+def _write(rows: list[dict], a: argparse.Namespace, started: str) -> None:
+    if a.csv:
+        keys = list(dict.fromkeys(k for r in rows for k in r))
+        with open(a.csv, "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=keys)
+            w.writeheader()
+            w.writerows(rows)
+    if a.json:
+        with open(a.json, "w", encoding="utf-8") as fh:
+            json.dump({"started": started, "version": __version__, "hosts": rows}, fh, indent=1)
+
+
+def cmd_ssh(a: argparse.Namespace) -> int:
+    hosts, sections = _host_list(a, 22)
+    if not hosts:
+        print("give at least one host, or --file")
+        return 2
+    started = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    with ThreadPoolExecutor(max_workers=max(1, a.workers)) as pool:
+        infos = list(pool.map(lambda hp: SSH.fetch(hp[0], hp[1], timeout=a.timeout), hosts))
+    print(f"# pqlevel {__version__} ssh started {started}, {len(hosts)} host(s)")
+    for info in infos:
+        print("\n".join(SSH.report_lines(info)))
+    _write([i.row() for i in infos], a, started)
+    if len(infos) > 1:
+        answered = [i for i in infos if not i.error]
+        print()
+        print(f"{len(answered)} of {len(infos)} answered; post-quantum key exchange offered by "
+              f"{sum(1 for i in answered if i.pq_kex())}; a post-quantum host key by "
+              f"{sum(1 for i in answered if i.pq_hostkeys())}")
+        for c in SSH.CLIENTS.values():
+            pq = sum(1 for i in answered if i.negotiate(c)[0] in SSH.PQ_KEX)
+            print(f"  {c.label}: post-quantum with {pq}, classical with {len(answered) - pq}")
+        return 0
+    i = infos[0]
+    return 3 if i.error else (0 if i.pq_kex() else 2)
+
+
+def cmd_certs(a: argparse.Namespace) -> int:
+    hosts, sections = _host_list(a, 443)
+    if not hosts:
+        print("give at least one host, or --file")
+        return 2
+    started = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    with ThreadPoolExecutor(max_workers=max(1, a.workers)) as pool:
+        reps = list(pool.map(lambda hp: C.fetch(hp[0], hp[1], timeout=a.timeout), hosts))
+    print(f"# pqlevel {__version__} certs started {started}, {len(hosts)} host(s)")
+    for rep in reps:
+        print("\n".join(C.report_lines(rep)))
+    rows = [r.row() for r in reps]
+    for r in rows:
+        r["section"] = sections.get(f"{r['host']}:{r['port']}", "")
+    _write(rows, a, started)
+    if len(reps) > 1:
+        print()
+        groups = {"": reps} if not sections else {}
+        for name in dict.fromkeys(sections.values()):
+            groups[name] = [r for r in reps if sections.get(f"{r.host}:{r.port}") == name]
+        for name, part in groups.items():
+            ok = [r for r in part if not r.error]
+            counts: dict[str, int] = {}
+            for r in ok:
+                counts[r.leaf.key.label] = counts.get(r.leaf.key.label, 0) + 1
+            print(f"{name or 'all'}: {len(ok)} of {len(part)} answered; server keys: "
+                  + ", ".join(f"{k} {v}" for k, v in sorted(counts.items(), key=lambda kv: -kv[1])))
+        return 0
+    rep = reps[0]
+    return 3 if rep.error else (2 if rep.weakest() in ("256-bit curve", "other curve", "EdDSA") else 0)
+
+
+def cmd_local(a: argparse.Namespace) -> int:
+    rep = L.check(ssh_host=a.ssh_host, ssh_dir=a.ssh_dir, sshd_config=a.sshd_config,
+                  wg_paths=a.wg if a.wg else None, system=not a.no_system)
+    print("\n".join(rep.lines()))
+    print(f"\n{rep.changes} change(s) suggested")
+    return 1 if rep.changes else 0
+
+
 def cmd_profiles(a: argparse.Namespace) -> int:
     for p in PROFILES.values():
         print(f"{p.key:<18} {p.label}")
@@ -197,6 +303,32 @@ def main(argv=None) -> int:
 
     p = sub.add_parser("profiles", help="list the client profiles and their sources")
     p.set_defaults(fn=cmd_profiles)
+
+    h = sub.add_parser("ssh", help="an SSH server's key exchange methods and host keys (read before any login)")
+    h.add_argument("hosts", nargs="*")
+    h.add_argument("--file", help="one host per line, # comments and '# == Section' lines allowed")
+    h.add_argument("--timeout", type=float, default=10.0)
+    h.add_argument("--workers", type=int, default=4)
+    h.add_argument("--csv")
+    h.add_argument("--json")
+    h.set_defaults(fn=cmd_ssh)
+
+    t = sub.add_parser("certs", help="key types in a server's TLS certificate chain")
+    t.add_argument("hosts", nargs="*")
+    t.add_argument("--file", help="one host per line, # comments and '# == Section' lines allowed")
+    t.add_argument("--timeout", type=float, default=10.0)
+    t.add_argument("--workers", type=int, default=4)
+    t.add_argument("--csv")
+    t.add_argument("--json")
+    t.set_defaults(fn=cmd_certs)
+
+    lo = sub.add_parser("local", help="this machine's OpenSSH, SSH keys and WireGuard configs")
+    lo.add_argument("--ssh-host", default="localhost", help="host name to evaluate ssh settings for (no connection)")
+    lo.add_argument("--ssh-dir", default="~/.ssh")
+    lo.add_argument("--sshd-config", default="/etc/ssh/sshd_config")
+    lo.add_argument("--wg", nargs="*", help="WireGuard config files (default: /etc/wireguard/*.conf)")
+    lo.add_argument("--no-system", action="store_true", help="skip /etc/ssh and /etc/wireguard")
+    lo.set_defaults(fn=cmd_local)
 
     a = ap.parse_args(argv)
     return a.fn(a)

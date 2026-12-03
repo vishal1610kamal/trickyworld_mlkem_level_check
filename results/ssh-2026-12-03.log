@@ -1,0 +1,155 @@
+# pqlevel 1.1.0 ssh started 2026-12-03T05:33:45Z, 15 host(s)
+github.com:22
+  server says: eb0202c0
+  post-quantum key exchange: mlkem768x25519-sha256, sntrup761x25519-sha512, sntrup761x25519-sha512@openssh.com
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-512, rsa-sha2-256, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets sntrup761x25519-sha512@openssh.com [post-quantum], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets sntrup761x25519-sha512 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+ssh.github.com:443
+  server says: eb0202c0
+  post-quantum key exchange: mlkem768x25519-sha256, sntrup761x25519-sha512, sntrup761x25519-sha512@openssh.com
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-512, rsa-sha2-256, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets sntrup761x25519-sha512@openssh.com [post-quantum], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets sntrup761x25519-sha512 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+gitlab.com:22
+  server says: GitLab-SSHD
+  post-quantum key exchange: mlkem768x25519-sha256
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: ssh-dss, ecdsa-sha2-nistp256, ssh-ed25519, rsa-sha2-256, rsa-sha2-512, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-dss (DSA), ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+altssh.gitlab.com:443
+  server says: GitLab-SSHD
+  post-quantum key exchange: mlkem768x25519-sha256
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: ssh-dss, ecdsa-sha2-nistp256, ssh-ed25519, rsa-sha2-256, rsa-sha2-512, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-dss (DSA), ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+bitbucket.org:22
+  server says: conker_80cbaad39f-17503 43e8be587a23
+  post-quantum key exchange: mlkem768x25519-sha256
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+altssh.bitbucket.org:443
+  server says: conker_80cbaad39f-17503 9264c3736f4b
+  post-quantum key exchange: mlkem768x25519-sha256
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+ssh.dev.azure.com:22
+  server says: SSHBlackbox.10
+  post-quantum key exchange: none offered
+  host keys: rsa-sha2-512, rsa-sha2-256
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 9.9                                                    gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-512
+vs-ssh.visualstudio.com:22
+  server says: SSHBlackbox.10
+  post-quantum key exchange: none offered
+  host keys: rsa-sha2-512, rsa-sha2-256
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 9.9                                                    gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-512
+git-codecommit.ap-south-1.amazonaws.com:22
+  server says: AWSCodeCommit VGh1LCAwMyBEZWMgMjAyNiAwNTozMzozMiArMDAwMMX66Wy1D9JDTNcKwcsVycvbVkoTTplf9Ag0AmA0hRG5mkJxMGFaK1Nya0hjd3FSam9iTTBEbGFhcEFCQ1I0ZjlqaDRMbmhNRkllbmM9
+  post-quantum key exchange: none offered
+  host keys: rsa-sha2-256, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-256
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-256
+  OpenSSH 9.9                                                    gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-256
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets diffie-hellman-group-exchange-sha256 [CLASSICAL], host key rsa-sha2-256
+hf.co:22
+  no answer: timed out
+codeberg.org:22
+  server says: OpenSSH_10.0p2 Debian-7+deb13u4
+  post-quantum key exchange: mlkem768x25519-sha256, sntrup761x25519-sha512, sntrup761x25519-sha512@openssh.com
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: rsa-sha2-512, rsa-sha2-256, ecdsa-sha2-nistp256, ssh-ed25519
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets sntrup761x25519-sha512@openssh.com [post-quantum], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets sntrup761x25519-sha512 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+gitea.com:22
+  server says: Go
+  post-quantum key exchange: mlkem768x25519-sha256
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: rsa-sha2-256, rsa-sha2-512, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets curve25519-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 9.9                                                    gets mlkem768x25519-sha256 [post-quantum], host key rsa-sha2-512
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key rsa-sha2-512
+git.sr.ht:22
+  server says: OpenSSH_10.3
+  post-quantum key exchange: mlkem768x25519-sha256, sntrup761x25519-sha512, sntrup761x25519-sha512@openssh.com
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: rsa-sha2-512, rsa-sha2-256, ecdsa-sha2-nistp256, ssh-ed25519
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets sntrup761x25519-sha512@openssh.com [post-quantum], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets sntrup761x25519-sha512 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+git.launchpad.net:22
+  server says: Twisted_20.3.0+lp11
+  post-quantum key exchange: mlkem768x25519-sha256
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: rsa-sha2-512, rsa-sha2-256, ssh-rsa
+  post-quantum host key: none (ssh-mldsa44-ed25519 needs OpenSSH 10.6 on the server)
+  legacy host key types still offered: ssh-rsa (RSA with SHA-1 signatures)
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets curve25519-sha256 [CLASSICAL], host key rsa-sha2-512
+  OpenSSH 9.9                                                    gets mlkem768x25519-sha256 [post-quantum], host key rsa-sha2-512
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key rsa-sha2-512
+aur.archlinux.org:22
+  server says: OpenSSH_10.6
+  post-quantum key exchange: mlkem768x25519-sha256, sntrup761x25519-sha512, sntrup761x25519-sha512@openssh.com
+  256-bit curve key exchange also offered: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256
+  host keys: rsa-sha2-512, rsa-sha2-256, ecdsa-sha2-nistp256, ssh-ed25519, ssh-mldsa44-ed25519
+  post-quantum host key: ssh-mldsa44-ed25519
+  OpenSSH 8.9 (Ubuntu 22.04 LTS)                                 gets curve25519-sha256 [CLASSICAL], host key ssh-ed25519
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2)     gets sntrup761x25519-sha512@openssh.com [post-quantum], host key ssh-ed25519
+  OpenSSH 9.9                                                    gets sntrup761x25519-sha512 [post-quantum], host key ssh-ed25519
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2) gets mlkem768x25519-sha256 [post-quantum], host key ssh-ed25519
+
+14 of 15 answered; post-quantum key exchange offered by 11; a post-quantum host key by 1
+  OpenSSH 8.9 (Ubuntu 22.04 LTS): post-quantum with 0, classical with 14
+  OpenSSH 9.0 to 9.8 (Ubuntu 24.04 LTS: 9.6, Debian 12: 9.2): post-quantum with 5, classical with 9
+  OpenSSH 9.9: post-quantum with 11, classical with 3
+  OpenSSH 10.0 to 10.6 (Debian 13: 10.0, Ubuntu 26.04 LTS: 10.2): post-quantum with 11, classical with 3

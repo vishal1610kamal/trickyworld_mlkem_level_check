@@ -1,0 +1,730 @@
+# pqlevel 1.1.0 certs started 2026-12-03T05:33:19Z, 89 host(s)
+www.onlinesbi.sbi:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       www.onlinesbi.sbi                                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert EV RSA CA G2
+  intermediate DigiCert EV RSA CA G2                            RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+sbi.co.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.sbi.co.in                                      RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Entrust DV TLS Issuing RSA CA 2
+  intermediate Entrust DV TLS Issuing RSA CA 2                  RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+  root (sent)  USERTrust RSA Certification Authority            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+www.hdfcbank.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.hdfc.bank.in                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  intermediate DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root CA
+netbanking.hdfcbank.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       hdfcbank.com                                     ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by YE2
+  intermediate YE2                                              ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by Root YE
+  intermediate Root YE                                          ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by ISRG Root X2
+  intermediate ISRG Root X2                                     ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by ISRG Root X1
+www.icicibank.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.icicibank.com                                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  intermediate Sectigo Public Server Authentication CA OV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+infinity.icicibank.com:443
+  TLSv1.2, ECDHE-RSA-AES128-GCM-SHA256
+  server       infinity.icicibank.com                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  intermediate Sectigo Public Server Authentication CA OV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+  root (sent)  USERTrust RSA Certification Authority            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+www.axisbank.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.axisbank.com                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+omni.axisbank.co.in:443
+  no answer: [Errno -2] Name or service not known
+www.kotak.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.kotak.com                                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by YR1
+  intermediate YR1                                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Root YR
+  intermediate Root YR                                          RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by ISRG Root X1
+netbanking.kotak.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       netbanking.kotak.com                             RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by WR1
+  intermediate WR1                                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GTS Root R1
+  intermediate GTS Root R1                                      RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by GlobalSign Root CA
+www.pnbindia.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       pnbindia.in                                      RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign GCC R3 EV TLS CA 2025
+  intermediate GlobalSign GCC R3 EV TLS CA 2025                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+  root (sent)  GlobalSign                                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+www.netpnb.com:443
+  no answer: [Errno -2] Name or service not known
+www.bankofbaroda.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.bankofbaroda.in                                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign RSA OV SSL CA 2018
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root CA                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-1 by DigiCert Global Root CA
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  intermediate DigiCert EV RSA CA G2                            RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  intermediate DigiCert Global G2 TLS RSA SHA256 2020 CA1       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root CA                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-1 by DigiCert Global Root CA
+  intermediate DigiCert TLS RSA SHA256 2020 CA1                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root CA
+  intermediate DigiCert SHA2 Extended Validation Server CA      RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert High Assurance EV Root CA
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  intermediate emSign SSL CA - G1                               RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by emSign Root CA - G1
+  root (sent)  emSign Root CA - G1                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by emSign Root CA - G1
+  intermediate DigiCert TLS RSA SHA256 2020 CA1                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root CA
+  root (sent)  GlobalSign                                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+  intermediate GlobalSign RSA OV SSL CA 2018                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+  root (sent)  GlobalSign                                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+  intermediate GlobalSign RSA OV SSL CA 2018                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+  intermediate GlobalSign GCC R46 OV TLS CA 2025                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign Root R46
+  root (sent)  GlobalSign Root R46                              RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root R46
+  intermediate GlobalSign GCC R46 OV TLS CA 2025                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign Root R46
+  root (sent)  GlobalSign Root R46                              RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root R46
+  root (sent)  GlobalSign Root R46                              RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root R46
+  intermediate GlobalSign GCC R46 OV TLS CA 2025                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign Root R46
+www.canarabank.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       canarabank.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  intermediate Amazon RSA 2048 M04                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+www.unionbankofindia.co.in:443
+  no answer: timed out
+www.bankofindia.co.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       bankofindia.bank.in                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  intermediate Sectigo Public Server Authentication CA OV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+  intermediate USERTrust RSA Certification Authority            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by AAA Certificate Services
+www.indianbank.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       indianbank.bank.in                               RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust EV RSA CA G2
+  intermediate GeoTrust EV RSA CA G2                            RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.centralbankofindia.co.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.centralbankofindia.co.in                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign RSA OV SSL CA 2018
+  intermediate GlobalSign RSA OV SSL CA 2018                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+  root (sent)  GlobalSign                                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+www.iob.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       www.iob.in                                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GoDaddy TLS Intermediate CA DV - R1v1
+  intermediate GoDaddy TLS Intermediate CA DV - R1v1            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by GoDaddy TLS Root CA - R1
+  intermediate GoDaddy TLS Root CA - R1                         RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by Go Daddy Root Certificate Authority - G2
+  root (sent)  Go Daddy Root Certificate Authority - G2         RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Go Daddy Root Certificate Authority - G2
+www.ucobank.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.uco.bank.in                                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign GCC R46 OV TLS CA 2025
+  intermediate GlobalSign GCC R46 OV TLS CA 2025                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign Root R46
+  root (sent)  GlobalSign Root R46                              RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root R46
+www.idbibank.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       idbi.bank.in                                     RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-384 by GlobalSign GCC R46 EV TLS CA 2025
+  intermediate GlobalSign GCC R46 EV TLS CA 2025                RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root R46
+  root (sent)  GlobalSign Root R46                              RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root R46
+  intermediate idbi.bank.in                                     RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-384 by GlobalSign GCC R46 EV TLS CA 2025
+  intermediate GlobalSign GCC R46 EV TLS CA 2025                RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root R46
+  root (sent)  GlobalSign Root R46                              RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root R46
+www.idfcfirstbank.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.idfcbank.com                                 ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by Sectigo Public Server Authentication CA EV E36
+  intermediate Sectigo Public Server Authentication CA EV E36   ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by Sectigo Public Server Authentication Root E46
+  intermediate Sectigo Public Server Authentication Root E46    ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by USERTrust ECC Certification Authority
+www.indusind.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       indusind.com                                     RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  intermediate Sectigo Public Server Authentication CA OV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+www.yesbank.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       yesbank.in                                       ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+www.federalbank.co.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       federal.bank.in                                  RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.rblbank.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.rblbank.com                                    ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+www.aubank.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       aubank.in                                        ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by WE1
+  intermediate WE1                                              ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by GTS Root R4
+  intermediate GTS Root R4                                      ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by GlobalSign Root CA
+www.incometax.gov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.incometax.gov.in                             ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+eportal.incometax.gov.in:443
+  TLSv1.2, ECDHE-RSA-AES256-GCM-SHA384
+  server       eportal.incometax.gov.in                         RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Entrust OV TLS Issuing RSA CA 2
+  intermediate Entrust OV TLS Issuing RSA CA 2                  RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+uidai.gov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.uidai.gov.in                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+  intermediate Sectigo Public Server Authentication CA OV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  root (sent)  USERTrust RSA Certification Authority            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+myaadhaar.uidai.gov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.uidai.gov.in                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  intermediate Sectigo Public Server Authentication CA OV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+  root (sent)  USERTrust RSA Certification Authority            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+www.digilocker.gov.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.digilocker.gov.in                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by RapidSSL TLS RSA CA G1
+  intermediate RapidSSL TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.india.gov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.india.gov.in                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by YR2
+  intermediate YR2                                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Root YR
+  intermediate Root YR                                          RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by ISRG Root X1
+www.irctc.co.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.irctc.co.in                                  ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+www.gst.gov.in:443
+  TLSv1.2, ECDHE-RSA-AES128-GCM-SHA256
+  server       *.gst.gov.in                                     RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign RSA OV SSL CA 2018
+  intermediate GlobalSign RSA OV SSL CA 2018                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+  root (sent)  GlobalSign                                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+www.epfindia.gov.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.epfindia.gov.in                                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+unifiedportal-mem.epfindia.gov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.epfindia.gov.in                                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.rbi.org.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.rbi.org.in                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.cert-in.org.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       cert-in.org.in                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.passportindia.gov.in:443
+  TLSv1.2, ECDHE-RSA-AES256-GCM-SHA384
+  server       *.passportindia.gov.in                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.mygov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       mygov.in                                         ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+web.umang.gov.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.umang.gov.in                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  intermediate Amazon RSA 2048 M04                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+parivahan.gov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.parivahan.gov.in                               ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by YE1
+  intermediate YE1                                              ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by Root YE
+  intermediate Root YE                                          ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by ISRG Root X2
+  intermediate ISRG Root X2                                     ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by ISRG Root X1
+www.meity.gov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.meity.gov.in                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by YR2
+  intermediate YR2                                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Root YR
+  intermediate Root YR                                          RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by ISRG Root X1
+www.sebi.gov.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.sebi.gov.in                                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA DV R36
+  intermediate Sectigo Public Server Authentication CA DV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+www.nseindia.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.nseindia.com                                 ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+www.bseindia.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.bseindia.com                                   ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+licindia.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.licindia.in                                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  intermediate Sectigo Public Server Authentication CA OV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+  root (sent)  USERTrust RSA Certification Authority            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+www.npci.org.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       npci.org.in                                      ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+www.bhimupi.org.in:443
+  TLSv1.2, ECDHE-RSA-AES128-GCM-SHA256
+  server       www.bhimupi.org.in                               RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 S22
+  intermediate Amazon RSA 2048 S22                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+paytm.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.paytm.com                                      ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by GeoTrust G3 TLS ECC P-384 SHA384 2026 CA1
+  intermediate GeoTrust G3 TLS ECC P-384 SHA384 2026 CA1        ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+www.phonepe.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.phonepe.com                                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GoDaddy TLS Intermediate CA DV - R1v1
+  intermediate GoDaddy TLS Intermediate CA DV - R1v1            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by GoDaddy TLS Root CA - R1
+  intermediate GoDaddy TLS Root CA - R1                         RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by Go Daddy Root Certificate Authority - G2
+www.razorpay.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.razorpay.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  intermediate Amazon RSA 2048 M04                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+api.razorpay.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.razorpay.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by RapidSSL TLS RSA CA G1
+  intermediate RapidSSL TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.cashfree.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.cashfree.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by RapidSSL TLS RSA CA G1
+  intermediate RapidSSL TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+api.cashfree.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.cashfree.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by RapidSSL TLS RSA CA G1
+  intermediate RapidSSL TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.payu.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.payu.in                                        RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.billdesk.com:443
+  TLSv1.2, ECDHE-RSA-AES256-GCM-SHA384
+  server       www.billdesk.com                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Entrust OV TLS Issuing RSA CA 2
+  intermediate Entrust OV TLS Issuing RSA CA 2                  RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+  root (sent)  USERTrust RSA Certification Authority            RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by USERTrust RSA Certification Authority
+www.mobikwik.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.mobikwik.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign GCC R46 OV TLS CA 2025
+  intermediate GlobalSign GCC R46 OV TLS CA 2025                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign Root R46
+  intermediate GlobalSign Root R46                              RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root CA
+www.cred.club:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.cred.club                                      RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign GCC R6 AlphaSSL CA 2025
+  intermediate GlobalSign GCC R6 AlphaSSL CA 2025               RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+  intermediate GlobalSign                                       RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by GlobalSign Root CA
+  root (sent)  GlobalSign Root CA                               RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-1 by GlobalSign Root CA
+www.bharatpe.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       bharatpe.com                                     RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M01
+  intermediate Amazon RSA 2048 M01                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+api.juspay.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       api.juspay.in                                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  intermediate Amazon RSA 2048 M04                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+secure.ccavenue.com:443
+  TLSv1.2, ECDHE-RSA-AES256-GCM-SHA384
+  server       www.ccavenue.com                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  intermediate GeoTrust TLS RSA CA G1                           RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.google.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.google.com                                   ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by WE2
+  intermediate WE2                                              ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by GTS Root R4
+  intermediate GTS Root R4                                      ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by GlobalSign Root CA
+pay.google.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.google.com                                     ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by WE2
+  intermediate WE2                                              ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by GTS Root R4
+  intermediate GTS Root R4                                      ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by GlobalSign Root CA
+www.cloudflare.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.cloudflare.com                               ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by WE1
+  intermediate WE1                                              ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by GTS Root R4
+  intermediate GTS Root R4                                      ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by GlobalSign Root CA
+www.microsoft.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.microsoft.com                                RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-384 by Microsoft TLS G2 RSA CA OCSP 04
+  intermediate Microsoft TLS G2 RSA CA OCSP 04                  RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Microsoft TLS RSA Root G2
+  intermediate Microsoft TLS RSA Root G2                        RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by DigiCert Global Root G2
+www.apple.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.apple.com                                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Apple Public EV Server RSA CA 1 - G1
+  intermediate Apple Public EV Server RSA CA 1 - G1             RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+github.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       github.com                                       ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by Sectigo Public Server Authentication CA DV E36
+  intermediate Sectigo Public Server Authentication CA DV E36   ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by Sectigo Public Server Authentication Root E46
+  intermediate Sectigo Public Server Authentication Root E46    ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by USERTrust ECC Certification Authority
+www.wikipedia.org:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       *.wikipedia.org                                  ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by YE2
+  intermediate YE2                                              ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by Root YE
+  intermediate Root YE                                          ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by ISRG Root X2
+  intermediate ISRG Root X2                                     ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by ISRG Root X1
+www.amazon.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       www.amazon.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  intermediate Amazon RSA 2048 M04                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+www.amazon.in:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       www.amazon.in                                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M01
+  intermediate Amazon RSA 2048 M01                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+aws.amazon.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       aws.amazon.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  intermediate Amazon RSA 2048 M04                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+kms.ap-south-1.amazonaws.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       kms.ap-south-1.amazonaws.com                     RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  intermediate Amazon RSA 2048 M04                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+secretsmanager.ap-south-1.amazonaws.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       secretsmanager.ap-south-1.amazonaws.com          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon RSA 2048 M01
+  intermediate Amazon RSA 2048 M01                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Amazon Root CA 1
+  intermediate Amazon Root CA 1                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Services Root Certificate Authority - G2
+www.facebook.com:443
+  TLSv1.3, TLS_CHACHA20_POLY1305_SHA256
+  server       *.facebook.com                                   ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with RSA with SHA-256 by DigiCert Global G2 TLS RSA SHA256 2020 CA1
+  intermediate DigiCert Global G2 TLS RSA SHA256 2020 CA1       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.whatsapp.com:443
+  TLSv1.3, TLS_CHACHA20_POLY1305_SHA256
+  server       *.whatsapp.net                                   ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with RSA with SHA-256 by DigiCert Global G2 TLS RSA SHA256 2020 CA1
+  intermediate DigiCert Global G2 TLS RSA SHA256 2020 CA1       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+www.netflix.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.netflix.com                                  ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+www.linkedin.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.linkedin.com                                 RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global G2 TLS RSA SHA256 2020 CA1
+  intermediate DigiCert Global G2 TLS RSA SHA256 2020 CA1       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+  root (sent)  DigiCert Global Root G2                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by DigiCert Global Root G2
+x.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.x.com                                          RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by YR2
+  intermediate YR2                                              RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Root YR
+  intermediate Root YR                                          RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-256 by ISRG Root X1
+openai.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       openai.com                                       ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by WE1
+  intermediate WE1                                              ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by GTS Root R4
+  intermediate GTS Root R4                                      ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by GlobalSign Root CA
+api.anthropic.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       api.anthropic.com                                ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by WE1
+  intermediate WE1                                              ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by GTS Root R4
+  intermediate GTS Root R4                                      ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by GlobalSign Root CA
+www.akamai.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.akamai.com                                   ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  intermediate DigiCert Global G3 TLS ECC SHA384 2020 CA1       ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by DigiCert Global Root G3
+www.fastly.com:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       www.fastly.com                                   RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Certainly Intermediate R1
+  intermediate Certainly Intermediate R1                        RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Starfield Root Certificate Authority - G2
+www.nist.gov:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       www.nist.gov                                     ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by YE2
+  intermediate YE2                                              ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by Root YE
+  intermediate Root YE                                          ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by ISRG Root X2
+  intermediate ISRG Root X2                                     ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by ISRG Root X1
+www.gov.uk:443
+  TLSv1.3, TLS_AES_128_GCM_SHA256
+  server       www.gov.uk                                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign RSA OV SSL CA 2018
+  intermediate GlobalSign RSA OV SSL CA 2018                    RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by GlobalSign
+signal.org:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       signal.org                                       ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-256 by WE1
+  intermediate WE1                                              ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by GTS Root R4
+  intermediate GTS Root R4                                      ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by GlobalSign Root CA
+www.zoho.com:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       *.zoho.com                                       RSA-2048         RSA under 3072 (the advisory allows 2K only for legacy support)
+               signed with RSA with SHA-256 by Sectigo Public Server Authentication CA DV R36
+  intermediate Sectigo Public Server Authentication CA DV R36   RSA-3072         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by Sectigo Public Server Authentication Root R46
+  intermediate Sectigo Public Server Authentication Root R46    RSA-4096         stopgap (RSA 3072 or more, the size the advisory asks for)
+               signed with RSA with SHA-384 by AAA Certificate Services
+www.trickyworld.in:443
+  TLSv1.3, TLS_AES_256_GCM_SHA384
+  server       trickyworld.in                                   ECDSA P-256      256-bit curve (a 256-bit curve the advisory asks you to inventory)
+               signed with ECDSA with SHA-384 by YE2
+  intermediate YE2                                              ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by Root YE
+  intermediate Root YE                                          ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with ECDSA with SHA-384 by ISRG Root X2
+  intermediate ISRG Root X2                                     ECDSA P-384      stopgap (P-384/P-521 are the curves the advisory still allows)
+               signed with RSA with SHA-256 by ISRG Root X1
+
+Banks: 24 of 27 answered; server keys: RSA-2048 19, ECDSA P-256 5
+Government and regulators: 21 of 21 answered; server keys: RSA-2048 15, ECDSA P-256 6
+UPI and payments: 15 of 15 answered; server keys: RSA-2048 13, ECDSA P-256 2
+Global reference points: 26 of 26 answered; server keys: ECDSA P-256 14, RSA-2048 12

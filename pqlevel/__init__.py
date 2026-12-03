@@ -1,5 +1,7 @@
-"""mlkem-level-check: which post-quantum TLS groups a server accepts, and what each browser would get.
+"""mlkem-level-check (pqlevel): post-quantum checks for TLS, SSH and WireGuard.
 
-Code behind the TrickyWorld article on Anthropic's 30 November 2026 lattice papers. Standard library only.
+1.0 (1 December 2026): which ML-KEM groups a TLS server accepts and what each browser gets, for the TrickyWorld
+article on Anthropic's lattice papers. 1.1 (3 December 2026): SSH servers, certificate chains and a local
+checklist, for the article on the NSA's post-quantum advisory. Standard library only.
 """
-__version__ = "1.0.0"
+__version__ = "1.1.0"
